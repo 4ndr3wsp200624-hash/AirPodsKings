@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirPodsKings</title>
+  <meta name="description" content="AirPodsKings: Auriculares inalámbricos premium. Compra ahora al mejor precio.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #111;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+
+    header h1 { font-size: 1.5rem; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #27ae60; }
+
+    .hero {
+      text-align: center;
+      padding: 120px 20px 60px 20px;
+      background: #fff;
+    }
+
+    .hero img {
+      width: 250px;
+      max-width: 80%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .hero img:hover { transform: scale(1.05); }
+
+    .hero h2 { font-size: 2rem; margin-top: 20px; }
+
+    .price { font-size: 2rem; margin: 15px 0; color: #27ae60; font-weight: bold; }
+
+    .buy-btn {
+      background: #27ae60;
+      color: white;
+      padding: 15px 35px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .buy-btn:hover {
+      background: #1e8f4f;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      margin-top: 40px;
+      background: #fff;
+      border-radius: 15px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #111;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .feature-card {
+      background: #f1f1f1;
+      padding: 25px;
+      width: 260px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .feature-card h3 { margin-bottom: 10px; color: #111; }
+
+    .contact-form {
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .contact-form button {
+      background: #27ae60;
+      color: white;
+      padding: 15px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #1e8f4f;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-radius: 15px 15px 0 0;
+    }
+
+    @media (max-width: 768px) {
+      .features { flex-direction: column; align-items: center; }
+      header { flex-direction: column; gap: 10px; }
+      .hero h2 { font-size: 1.6rem; }
+      .price { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AirPodsKings</h1>
+    <nav>
+      <a href="#hero">Inicio</a>
+      <a href="#features">Características</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5AAAAOOEAYAAAAmACGMAAAKomlDQ1BJQ0MgUHJvZmlsZQAASImVlwdQk9kWx+/3pTcgJCCd0Jsg..." alt="AirPodsKings" />
+    <h2>Sonido increíble. Comodidad total.</h2>
+    <p class="price">60€</p>
+    <!-- Botón de pago PayPal -->
+    <button class="buy-btn" onclick="location.href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TU_CODIGO_DE_BOTON'">
+      Comprar ahora
+    </button>
+  </section>
+
+  <section id="features">
+    <h2>Características</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>💎 Calidad de sonido</h3>
+        <p>Bajos potentes y audio claro para música, juegos y llamadas.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🔋 Batería larga</h3>
+        <p>Hasta 20 horas de uso con el estuche de carga.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🎤 Micrófono HD</h3>
+        <p>Llamadas nítidas gracias al micrófono de reducción de ruido.</p>
+      </div>
+      <div class="feature-card">
+        <h3>💧 Resistentes al sudor</h3>
+        <p>Perfectos para entrenar o salir a correr.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contacto / Compra Rápida</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <textarea rows="5" placeholder="Mensaje o detalles de compra"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 AirPodsKings</p>
+  </footer>
+
+</body>
+</html>
+
+
